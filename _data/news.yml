@@ -1,4 +1,4 @@
 # Newest first. image and link are optional.
-- { date: "Dec 2026", text: "Joining the Mechanical Engineering Department at IIT Kharagpur."}
-#- { date: "Aug 2026", text: "Sample: welcome to our newest PhD student.", link: "https://doi.org/"}
-#- { date: "Jun 2026", text: "Sample: field season begins.", image: "" }
+- { date: "Dec 2026", text: "Joined the Mechanical Engineering Department at IIT Kharagpur."}
+- { date: "Jan 2027-", text: "Will be taking the Introductory Engineering Drawing course for the 2026-27 Spring Semester"}
+#- { date: "Jun 2026", text: "Sample: field season begins.", image: "" , link: "https://doi.org/}
