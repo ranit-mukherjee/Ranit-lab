@@ -1,18 +1,3 @@
-# grants: grant ids.  projects: project file names (no .md).  Keep the spacing as shown.
-- #year: 2027
-  #title: "First Paper from the Lab"
-  #authors: "You, You, You, and Me"
-  #venue: "Journal"
-  #link: "https://doi.org/"
-  #grants: [agency-a]
-  #projects: [freezing-granular-channels]
-- #year: 2027
-  #title: "Another Paper from the Lab"
-  #authors: "You, You, You, and Me"
-  #venue: "Journal"
-  #link: "https://doi.org/"
-  #grants: [agency-b]
-  #projects: [liquid-marble-bioreactors]
 - year: 2026
   title: "Pattern formation in rectilinear flows of noncolloidal suspensions"
   authors: "Parham Poureslami, Ranit Mukherjee, and Sungyon Lee"
