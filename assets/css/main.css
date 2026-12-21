@@ -81,6 +81,7 @@ figcaption{font-size:.85rem;color:var(--mute);margin-top:8px}
 .progress{display:flow-root;position:relative;z-index:2;background:var(--bg)}
 .prose img,.prose video{max-width:100%;height:auto;float:none}
 .prose h2{font-size:2rem;margin-top:1.4em}
-.logo img{display:block;height:64px;width:auto;filter:none!important}
-.logo{margin-bottom:12px}
-@media(max-width:860px){.logo img{height:48px}}
+.logo{display:flex;align-items:center;gap:14px;margin-bottom:12px}
+.logo img{display:block;height:56px;width:auto;filter:none!important}
+.logo span{font:400 2.6rem/1 var(--cond);text-transform:uppercase;letter-spacing:.03em;white-space:nowrap}
+@media(max-width:860px){.logo img{height:44px}.logo span{font-size:2rem;white-space:normal}}
