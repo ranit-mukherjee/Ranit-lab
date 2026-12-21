@@ -19,6 +19,11 @@
   venue: "Physical Review Fluids"
   link: "https://doi.org/10.1103/tgvb-bh1n"
 - year: 2025
+  title: "Particle-laden filaments from a draining suspension"
+  authors: "Benjamin C. Druecke, Alireza Hooshanginejad, Ranit Mukherjee, Parham Poureslami, and Sungyon Lee"
+  venue: "Soft Matter"
+  link: "https://doi.org/10.1039/d5sm00654f"
+- year: 2025
   title: "Microscopic contact line dynamics dictate the emergent behaviors of particle rafts"
   authors: "Ranit Mukherjee, Zih-Yin Chen, Xiang Cheng, and Sungyon Lee"
   venue: "Physical Review Fluids"
@@ -30,7 +35,7 @@
   link: "https://doi.org/10.1073/pnas.2106938118"
 - year: 2021
   title: "Electrostatic jumping of frost"
-  authors: "Ranit Mukherjee,  S. Farzad Ahmadi,  Hongwei Zhang,  Rui Qiao, and  Jonathan B. Boreyko"
+  authors: "Ranit Mukherjee, S. Farzad Ahmadi, Hongwei Zhang, Rui Qiao, and Jonathan B. Boreyko"
   venue: "ACS Nano"
   link: "https://doi.org/10.1021/acsnano.0c09153"
 - year: 2020
