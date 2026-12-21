@@ -81,3 +81,6 @@ figcaption{font-size:.85rem;color:var(--mute);margin-top:8px}
 .progress{display:flow-root;position:relative;z-index:2;background:var(--bg)}
 .prose img,.prose video{max-width:100%;height:auto;float:none}
 .prose h2{font-size:2rem;margin-top:1.4em}
+.logo img{display:block;height:64px;width:auto;filter:none!important}
+.logo{margin-bottom:12px}
+@media(max-width:860px){.logo img{height:48px}}
