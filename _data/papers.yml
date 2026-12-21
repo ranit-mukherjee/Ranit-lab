@@ -1,18 +1,18 @@
 # grants: grant ids.  projects: project file names (no .md).  Keep the spacing as shown.
-- year: 2027
-  title: "First Paper from the Lab"
-  authors: "You, You, You, and Me"
-  venue: "Journal"
-  link: "https://doi.org/"
-  grants: [agency-a]
-  projects: [freezing-granular-channels]
-- year: 2027
-  title: "Another Paper from the Lab"
-  authors: "You, You, You, and Me"
-  venue: "Journal"
-  link: "https://doi.org/"
-  grants: [agency-b]
-  projects: [liquid-marble-bioreactors]
+- #year: 2027
+  #title: "First Paper from the Lab"
+  #authors: "You, You, You, and Me"
+  #venue: "Journal"
+  #link: "https://doi.org/"
+  #grants: [agency-a]
+  #projects: [freezing-granular-channels]
+- #year: 2027
+  #title: "Another Paper from the Lab"
+  #authors: "You, You, You, and Me"
+  #venue: "Journal"
+  #link: "https://doi.org/"
+  #grants: [agency-b]
+  #projects: [liquid-marble-bioreactors]
 - year: 2026
   title: "Pattern formation in rectilinear flows of noncolloidal suspensions"
   authors: "Parham Poureslami, Ranit Mukherjee, and Sungyon Lee"
@@ -33,5 +33,15 @@
   authors: "Ranit Mukherjee,  S. Farzad Ahmadi,  Hongwei Zhang,  Rui Qiao, and  Jonathan B. Boreyko"
   venue: "ACS Nano"
   link: "https://doi.org/10.1021/acsnano.0c09153"
+- year: 2020
+  title: "Bridging-droplet thermal diodes"
+  authors: "Mojtaba Edalatpour, Kevin Murphy, Ranit Mukherjee, and  Jonathan B. Boreyko"
+  venue: "Advanced Functional Materials"
+  link: "https://doi.org/10.1002/adfm.202004451"
+- year: 2019
+  title: "How surface orientation affects jumping-droplet condensation"
+  authors: "Ranit Mukherjee,  Austin Berrier,  Kevin Murphy, Joshua Vietez, and  Jonathan B. Boreyko"
+  venue: "Joule"
+  link: "https://doi.org/10.1016/j.joule.2019.03.004"
   
 
