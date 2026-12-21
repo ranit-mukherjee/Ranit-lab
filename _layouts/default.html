@@ -11,5 +11,12 @@
   {% include header.html %}
   <main>{{ content }}</main>
   {% include footer.html %}
+<script>
+(function(){
+  var els=document.querySelectorAll('.eml');
+  function reveal(){els.forEach(function(a){var m=a.dataset.u+'@'+a.dataset.d;a.href='mailto:'+m;a.textContent=m;});}
+  ['mousemove','touchstart','keydown','scroll'].forEach(function(ev){addEventListener(ev,reveal,{once:true,passive:true});});
+})();
+</script>
 </body>
 </html>

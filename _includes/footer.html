@@ -1,5 +1,5 @@
 <footer><div class="wrap">
   <div>&copy; {{ site.title }} {{ 'now' | date: "%Y" }}. All rights reserved.<div class="slogan">Nature &middot; Analog &middot; Physics</div></div>
   <div>Navigation{% for l in site.data.nav %}<br><a href="{{ l.url | relative_url }}">// {{ l.title }}</a>{% endfor %}</div>
-  <div class="r">{{ site.address }}<br><a href="mailto:{{ site.email }}">{{ site.email }}</a></div>
+  <div class="r">{{ site.address }}<br>{% include email.html %}{% if site.linkedin and site.linkedin != "" %}<br><a href="{{ site.linkedin }}" target="_blank" rel="noopener noreferrer">LinkedIn</a>{% endif %}</div>
 </div></footer>
